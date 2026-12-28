@@ -118,23 +118,20 @@ export default function Store({
   }, []);
   const sold = stock?.sold === 100;
   const cta = () => (
-    <>
-      <CheckoutConsent />
-      <button className="cta caps" onClick={open} disabled={sold}>
-        <span>CLAIM ONE OF THE 100</span>
-        <svg
-          width="17"
-          height="17"
-          viewBox="0 0 20 20"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          aria-hidden="true"
-        >
-          <path d="M3 17 17 3M4 3h13v13" />
-        </svg>
-      </button>
-    </>
+    <button className="cta caps" onClick={open} disabled={sold}>
+      <span>CLAIM ONE OF THE 100</span>
+      <svg
+        width="17"
+        height="17"
+        viewBox="0 0 20 20"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        aria-hidden="true"
+      >
+        <path d="M3 17 17 3M4 3h13v13" />
+      </svg>
+    </button>
   );
   const lead = (
     <div className="lead">
@@ -197,6 +194,7 @@ export default function Store({
         <li>Ships across India only</li>
       </ul>
       <Price stock={stock} />
+      <CheckoutConsent />
       {cta()}
       <small>Page locks permanently at 0 copies.</small>
     </div>
