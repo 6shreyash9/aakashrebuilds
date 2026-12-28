@@ -236,7 +236,7 @@ export default function Store({
           <i />
           <span>INDIA DELIVERY ONLY</span>
         </div>
-        <b aria-live="polite">{stock?.left ?? "—"} / 100 LEFT</b>
+        <b>Limited Edition</b>
         {animated && !sold && !prototypeMode && (
           <button
             className="menu-toggle"
