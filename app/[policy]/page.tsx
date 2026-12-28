@@ -356,48 +356,78 @@ export default async function Policy({
     ),
     shipping: (
       <>
-        <p>Effective Date: December 28, 2026</p>
-        <h2>Delivery Coverage</h2>
+        <p>{"Effective Date: December 29, 2026"}</p>
+        <h2>{"1. India-Only Serviceability (No International Forwarding)"}</h2>
         <p>
-          We currently ship within India only to serviceable domestic PIN codes
-          via domestic courier and logistics partners (such as NimbusPost,
-          Shiprocket, Delhivery, or DTDC). International shipping is not
-          available for the 100-copy Founding Edition.
+          {
+            "The 100-copy Founding Edition ships strictly to serviceable domestic PIN codes within India via courier partners (such as NimbusPost, Shiprocket, Delhivery, or DTDC). We do not offer international shipping, and we accept no responsibility for damage, loss, or customs issues occurring after delivery to a third-party international freight forwarder or re-shipper arranged by the buyer."
+          }
         </p>
-        <h2>Pre-Order, Dispatch & Delivery Timelines</h2>
-        <p>Release Date: January 1, 2027.</p>
+        <h2>{"2. Pre-Order Release & Dispatch Timeline"}</h2>
+        <p>{"Official Release Date: January 1, 2027."}</p>
         <p>
-          Order Processing & Dispatch: Every copy of the Founding Edition is
-          individually numbered, signed, and packed by hand. Founding Edition
-          pre-order dispatches are scheduled to begin between January 8 and
-          January 10, 2027, in the sequence claimed. Any orders placed after
-          dispatch begins are typically processed and dispatched within 3 to 5
-          business days of confirmation.
-        </p>
-        <p>Estimated Transit Time After Dispatch:</p>
-        <p>Metro & Major Cities: Typically 3 to 6 business days.</p>
-        <p>
-          Other Serviceable Indian Locations: Typically 6 to 10 business days.
+          {
+            "Founding Edition Dispatch Window: Because every book is personally hand-numbered, signed, inscribed, inspected, and packed by hand, pre-order dispatches are scheduled to begin between January 8 and January 10, 2027, in the exact sequence payments are verified."
+          }
         </p>
         <p>
-          Transit windows are estimates and may occasionally shift due to
-          weather, public holidays, or courier network disruptions.
+          {
+            "Subsequent Orders: Any orders confirmed after dispatch begins are typically dispatched within 3 to 5 business days (excluding Sundays and public holidays)."
+          }
         </p>
-        <h2>Shipping Fees & Tracking</h2>
+        <p>{"Estimated Transit Time After Dispatch:"}</p>
+        <p>{"Metro & Major Cities: Typically 3 to 6 business days."}</p>
         <p>
-          Applicable shipping charges (if any) are calculated and displayed
-          clearly on the checkout page before you complete payment via Razorpay.
+          {
+            "Other Serviceable Indian Towns/PIN Codes: Typically 6 to 10 business days."
+          }
         </p>
         <p>
-          Once your parcel is handed to the courier, a live tracking link is
-          sent to your registered email and/or SMS/WhatsApp.
+          {
+            "Transit durations are estimates and may vary due to weather, local restrictions, or courier delays."
+          }
         </p>
-        <h2>Undelivered Packages (RTO)</h2>
+        <h2>{"3. Pre-Dispatch Verification & Packing Logs"}</h2>
         <p>
-          Couriers typically make up to 3 delivery attempts. If a shipment
-          returns to us due to an incomplete address, wrong PIN code, refusal to
-          accept delivery, or unanswered phone calls, re-dispatch can be
-          arranged at the buyer's expense.
+          {
+            "Before sealing each parcel, we inspect the book and log verification records including: (a) the assigned hand-numbered copy/inscription plate photo, (b) condition check of the cover/spine, (c) outer-seal packaging photo, and (d) exact packed parcel weight. These records help resolve courier disputes or tampering investigations quickly and fairly."
+          }
+        </p>
+        <h2>{"4. Shipping Charges, Address Changes & Tracking"}</h2>
+        <p>
+          {
+            "Any applicable shipping charge is shown clearly before payment on Razorpay."
+          }
+        </p>
+        <p>
+          {"You may request an address correction by emailing "}
+          <a href="mailto:levrizz.work@gmail.com">{"levrizz.work@gmail.com"}</a>
+          {" or WhatsApp "}
+          <a href="https://wa.me/919302522257">{"+91 9302522257"}</a>
+          {
+            " only before the parcel is packed/handed over to the courier. Once dispatched, rerouting is not possible."
+          }
+        </p>
+        <p>
+          {
+            "A live tracking link is sent via email and/or SMS/WhatsApp once your parcel is picked up."
+          }
+        </p>
+        <h2>{"5. Failed Delivery, Refusal & Return-to-Origin (RTO)"}</h2>
+        <p>
+          {
+            "Couriers typically make up to 3 delivery attempts (often using OTP or phone confirmation). If a shipment is marked RTO due to an incorrect/incomplete address, wrong PIN code, unreachable phone number, refusal to accept delivery, or repeated unavailability:"
+          }
+        </p>
+        <p>
+          {
+            "Re-dispatch requires buyer payment of actual return-shipping plus fresh re-dispatch charges."
+          }
+        </p>
+        <p>
+          {
+            "Abandoned personalized copies that are returned to origin after valid courier attempts are not eligible for refund, as inscribed limited-edition books cannot be resold. (If an order was never attempted due to verified courier fault and cannot be re-delivered, statutory refund/replacement remedies apply.)"
+          }
         </p>
       </>
     ),
