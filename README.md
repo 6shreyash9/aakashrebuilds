@@ -27,7 +27,7 @@ For Supabase, set `DATABASE_URL` to a private server connection with TLS and run
 
 ## Verification
 
-With the local database running, `npm test` creates and drops a separate local test database. External APIs are mocked. For Playwright, install the matching browser with `npx playwright install chromium --only-shell`. Run `npm run build` followed by `node --env-file=.env.local tests/states.mjs`. This uses a temporary database and port 3011. With the local storefront running on port 3000, run `npm run shots`, `npm run shots -- prototype`, `node tests/film.mjs`, `node tests/interaction.mjs` and `node tests/review.mjs`. `node tests/motion.mjs` requires FFmpeg.
+With the local database running, `npm test` creates and drops a separate local test database. External APIs are mocked. For Playwright, install the matching browser with `npx playwright install chromium --only-shell`. Run `npm run build` followed by `node --env-file=.env.local tests/states.mjs`. This uses a temporary database and port 3011. With the local storefront running on port 3000, run `npm run shots`, `npm run shots -- prototype`, `node tests/film.mjs`, `node tests/interaction.mjs`, `node tests/resume.mjs` and `node tests/review.mjs`. `node tests/motion.mjs` requires FFmpeg.
 
 Before live payments, complete a Razorpay test checkout, verify the captured webhook and a retry, check the actual confirmation email, test a cancellation and late refund, and check the admin export. Verify the corrected physical spine, replace its source, update the single millimetre setting in `lib/book.ts` and run `npm run art`. Keep `LAUNCH_APPROVED=false` until explicitly cleared to publish.
 

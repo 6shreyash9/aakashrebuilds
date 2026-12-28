@@ -376,6 +376,28 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
     }, 380);
   }
   window.addEventListener("scroll", settle, { passive: true });
+  let resumeFrame = 0;
+  function resume() {
+    if (document.hidden) return;
+    cancelAnimationFrame(resumeFrame);
+    resumeFrame = requestAnimationFrame(() => {
+      resumeFrame = 0;
+      if (document.hidden) return;
+      lenis.resize();
+      lenis.reset();
+      gsap.ticker.wake();
+      ScrollTrigger.refresh();
+      ScrollTrigger.update();
+      const current = window.scrollY;
+      if (current !== previousScroll)
+        direction = Math.sign(current - previousScroll);
+      previousScroll = current;
+      settle();
+    });
+  }
+  document.addEventListener("visibilitychange", resume);
+  window.addEventListener("pageshow", resume);
+  window.addEventListener("focus", resume);
   function showContents() {
     contents.showModal();
     toggle.setAttribute("aria-expanded", "true");
@@ -498,11 +520,15 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
   }
   return () => {
     cancelAnimationFrame(raf);
+    cancelAnimationFrame(resumeFrame);
     clearTimeout(timer);
     engine.reset();
     resize.disconnect();
     rail.replaceChildren();
     window.removeEventListener("scroll", settle);
+    document.removeEventListener("visibilitychange", resume);
+    window.removeEventListener("pageshow", resume);
+    window.removeEventListener("focus", resume);
     gsap.ticker.remove(tick);
     lenis.destroy();
     stage.removeEventListener("pointermove", pointer);
