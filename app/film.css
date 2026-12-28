@@ -95,6 +95,7 @@
   inset: 0 var(--edge);
   pointer-events: none;
 }
+.film .lead .checkout-consent a,
 .film .lead .cta,
 .film .lead h1 {
   pointer-events: auto;
@@ -139,7 +140,7 @@
   left: 21vw;
   top: 8svh;
 }
-.film .lead p {
+.film .lead p:where(:not(.checkout-consent)) {
   font: 480 clamp(14px, 1.29vw, 24px)/1.28 var(--caps);
   letter-spacing: -0.033em;
   margin-bottom: 2.55svh;
@@ -594,7 +595,7 @@ dialog.contents {
     font-size: min(2.22vw, 1.2svh);
     margin-bottom: 1.6svh;
   }
-  .film .lead p {
+  .film .lead p:where(:not(.checkout-consent)) {
     font-size: min(3.96vw, 2.08svh);
     margin-bottom: 2.2svh;
   }

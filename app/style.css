@@ -285,7 +285,7 @@ h1 em {
   color: #d12b26;
   font-weight: 760;
 }
-.lead p {
+.lead p:where(:not(.checkout-consent)) {
   font-size: clamp(21px, 1.85vw, 29px);
   line-height: 1.28;
   margin: 0;
@@ -737,8 +737,11 @@ form [role="status"] {
   font-size: clamp(25px, 4vw, 36px);
 }
 .checkout-consent {
-  font-size: 16px;
-  line-height: 1.4;
+  max-inline-size: min(100%, 36ch);
+  margin: 0 0 12px;
+  font: 400 clamp(12px, 0.85vw, 14px)/1.45 var(--caps);
+  color: #c6baac;
+  text-wrap: pretty;
 }
 .checkout-consent a, .policy p a {
   text-decoration: underline;
@@ -765,7 +768,7 @@ form [role="status"] {
   .kicker {
     gap: 7px;
   }
-  .lead p {
+  .lead p:where(:not(.checkout-consent)) {
     font-size: 21px;
   }
   .lead h1 {
@@ -810,6 +813,9 @@ form [role="status"] {
   .tabs button {
     padding: 10px 4px;
   }
+  .scene .checkout-consent {
+    margin-inline: auto;
+  }
   .lead,
   .details {
     text-align: center;
@@ -826,7 +832,7 @@ form [role="status"] {
     margin: 13px auto 15px;
     line-height: 1.08;
   }
-  .lead p {
+  .lead p:where(:not(.checkout-consent)) {
     font-size: clamp(18px, 4.9vw, 22px);
   }
   small {
