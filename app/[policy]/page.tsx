@@ -467,25 +467,33 @@ export default async function Policy({
     ),
     contact: (
       <>
+        <p>Legal Name / Proprietor: Aakash Dilliwar</p>
         <p>
-          For order tracking, address updates before dispatch, or damaged-book
-          claims, reach us directly:
+          Brand / Author Handle: <strong>@Aakashrebuilds</strong> — THE UNSAID
         </p>
-        <p>Brand / Author: Aakash Dilliwar (@aakashrebuilds) — THE UNSAID</p>
         <p>
-          Support Email:{" "}
+          Website:{" "}
+          <a href="https://theunsaidbook.in/">https://theunsaidbook.in/</a>
+        </p>
+        <p>
+          Support & Grievance Email:{" "}
           <a href="mailto:levrizz.work@gmail.com">levrizz.work@gmail.com</a>
         </p>
         <p>
-          Phone / WhatsApp:{" "}
+          Phone / WhatsApp Support:{" "}
           <a href="https://wa.me/919302522257">+91 9302522257</a>
         </p>
         <p>Support Hours: Monday to Saturday, 10:00 AM – 6:00 PM IST</p>
         <p>
-          Operating Address: Azad Chowk, Kasaridih, Durg, Chhattisgarh 491001,
-          India
+          Principal Operating Address: Azad Chowk, Kasaridih, Durg, Chhattisgarh
+          491001, India
         </p>
-        <p>Response Time: Usually within 24 to 48 business hours.</p>
+        <p>Grievance Officer: Aakash Dilliwar (same contact details above)</p>
+        <p>
+          Response SLA: Ticket number, complaint copy, and acknowledgement
+          within 48 hours; full resolution within 30 days (typical replies
+          within 24–48 business hours).
+        </p>
       </>
     ),
   };

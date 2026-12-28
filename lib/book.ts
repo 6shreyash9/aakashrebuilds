@@ -61,5 +61,9 @@ export const policies = [
     label: "Refund & Cancellation",
     title: "Refund, Return & Cancellation Policy",
   },
-  { slug: "contact", label: "Contact Us", title: "Contact Us" },
+  {
+    slug: "contact",
+    label: "Contact Us",
+    title: "Contact Us & Grievance Redressal",
+  },
 ];
