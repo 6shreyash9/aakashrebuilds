@@ -13,108 +13,146 @@ export default async function Policy({
   const sections: Record<string, React.ReactNode> = {
     privacy: (
       <>
-        <p>Effective Date: December 28, 2026</p>
+        <p>{"Effective Date: December 29, 2026"}</p>
         <p>
-          Website:{" "}
-          <a href="https://theunsaidbook.in">https://theunsaidbook.in</a>
-        </p>
-        <p>Operated By: Aakash Dilliwar (@aakashrebuilds)</p>
-        <p>
-          This Privacy Policy explains how theunsaidbook.in ("we", "us", "our")
-          collects, uses, stores, and protects your personal information when
-          you visit our website, join our waitlist, or purchase THE UNSAID.
-        </p>
-        <h2>Information We Collect</h2>
-        <p>
-          Identity & Contact Details: Full name (including any name provided for
-          personal inscription), email address, and mobile number.
+          {"Website: "}
+          <a href="https://theunsaidbook.in">{"https://theunsaidbook.in"}</a>
         </p>
         <p>
-          Shipping Information: Full delivery address, landmark, city, state,
-          and Indian PIN code.
+          {"Data Fiduciary / Operated By: Aakash Dilliwar (@aakashrebuilds)"}
         </p>
         <p>
-          Payment & Order Metadata: Order ID, payment status, and transaction
-          reference ID. We do not collect or store your credit/debit card
-          numbers, CVV, UPI PIN, or banking passwords; all payments are
-          processed directly through Razorpay, a PCI-DSS compliant third-party
-          payment gateway.
-        </p>
-        <p>
-          Technical & Analytics Data: IP address, browser type, device details,
-          and basic cookies or tracking pixels (such as Meta Pixel or Google
-          Analytics) used to keep the website functional and measure site
-          traffic.
-        </p>
-        <h2>How We Use Your Information</h2>
-        <ul>
-          <li>
-            Process, hand-number, sign, pack, and ship your physical book across
-            India.
-          </li>
-          <li>
-            Send order confirmations, invoices, dispatch updates, and courier
-            tracking links via email, SMS, or WhatsApp.
-          </li>
-          <li>
-            Provide customer support and process damaged-copy replacements or
-            approved refunds.
-          </li>
-          <li>
-            Send release updates or restock alerts only if you explicitly join
-            the waitlist or opt in.
-          </li>
-          <li>
-            Meet Indian tax, accounting, and legal compliance obligations.
-          </li>
-        </ul>
-        <h2>Sharing of Information</h2>
-        <p>
-          We do not sell, rent, or trade your personal data. Information is
-          shared strictly on a need-to-know basis with:
+          {"This Privacy Policy describes how "}
+          <a href="https://theunsaidbook.in">{"theunsaidbook.in"}</a>
+          {
+            ' ("we", "us", "our") collects, uses, stores, discloses, and protects your personal information when you visit our website, join our waitlist, or purchase THE UNSAID (First Founding Edition). It is framed in line with applicable provisions of the Information Technology Act, 2000 (and rules framed thereunder) and prepared for alignment with India\'s Digital Personal Data Protection (DPDP) Act, 2023 and DPDP Rules, 2025 (whose core Data Fiduciary obligations take effect on May 13, 2027).'
+          }
         </p>
         <ul>
           <li>
-            Payment Gateway (Razorpay) to authorize and settle your payment.
+            {
+              "Identity & Contact Data: Full name, optional inscription name requested for page one, email address, and mobile/WhatsApp number."
+            }
           </li>
           <li>
-            Courier & Logistics Partners (such as NimbusPost, Shiprocket,
-            Delhivery, or DTDC) to deliver your order and share tracking alerts.
+            {
+              "Shipping & Delivery Data: Complete street address, landmark, city, state, and 6-digit Indian PIN code."
+            }
           </li>
           <li>
-            Hosting & Email Providers to operate the website and deliver order
-            receipts.
+            {
+              "Order & Payment Metadata: Order ID, copy number assigned, payment status, timestamp, and Razorpay Payment ID / Refund Reference Number (RRN/ARN). We never collect or store your card numbers, CVV, UPI PIN, or banking passwords. All payments are processed directly by Razorpay under PCI-DSS security standards."
+            }
           </li>
           <li>
-            Legal or Regulatory Authorities only when required under applicable
-            Indian law.
+            {
+              "Verification, Consent & Anti-Fraud Logs: Checkout consent timestamps, IP address, browser/device metadata, pre-dispatch packing records (parcel weight, outer-seal photo, and numbered-plate photo), courier Proof of Delivery (POD/OTP), support communications, and any unboxing video or photographs you submit for a damage claim."
+            }
+          </li>
+          <li>
+            {
+              "Cookies & Analytics: Essential session cookies and performance/analytics tools (such as Google Analytics or Meta Pixel, if enabled) to maintain site functionality, measure campaign reach, and detect bot or automated abuse."
+            }
           </li>
         </ul>
-        <h2>Data Security & Retention</h2>
+        <p>{"We process your data strictly for specified, lawful purposes:"}</p>
+        <ul>
+          <li>
+            {
+              "Fulfilling, hand-numbering, personally signing/inscribing, packing, and shipping your physical book across India."
+            }
+          </li>
+          <li>
+            {
+              "Sending transactional receipts, dispatch notifications, courier tracking links, and support replies via email, SMS, or WhatsApp."
+            }
+          </li>
+          <li>
+            {
+              "Reviewing damage, defect, cancellation, or refund claims and contesting unauthorized or bad-faith payment chargebacks."
+            }
+          </li>
+          <li>
+            {
+              "Sending edition-release or waitlist updates only where you have opted in or joined the waitlist (unsubscribe anytime)."
+            }
+          </li>
+          <li>
+            {
+              "Meeting statutory Indian tax, accounting, consumer-grievance, and legal compliance duties."
+            }
+          </li>
+        </ul>
         <p>
-          All pages and checkout flows run over HTTPS/SSL encryption. Order
-          records are retained only for as long as needed to fulfill deliveries,
-          resolve support claims, and satisfy statutory Indian accounting rules.
+          {
+            "We do not sell, rent, or trade your personal information. Data is shared strictly on a need-to-know basis with:"
+          }
         </p>
-        <h2>Your Rights</h2>
+        <ul>
+          <li>
+            {
+              "Payment Gateway (Razorpay) to process payments, issue refunds, and resolve payment disputes or chargebacks."
+            }
+          </li>
+          <li>
+            {
+              "Courier & Logistics Partners (such as NimbusPost, Shiprocket, Delhivery, or DTDC) to deliver your parcel and trigger delivery alerts/OTP verification."
+            }
+          </li>
+          <li>
+            {
+              "Technology & Hosting Providers (website hosting, transactional email, cloud storage) bound by confidentiality obligations."
+            }
+          </li>
+          <li>
+            {
+              "Banks, Card Networks, NPCI, Regulators, or Courts where required by applicable Indian law or strictly necessary to defend a payment dispute, copyright infringement claim, or legal proceeding."
+            }
+          </li>
+        </ul>
         <p>
-          Under India's Digital Personal Data Protection Act, you may request
-          access to your personal data, ask to correct inaccurate shipping or
-          contact details prior to dispatch, opt out of promotional messages, or
-          request deletion of non-mandatory data by writing to{" "}
-          <a href="mailto:levrizz.work@gmail.com">levrizz.work@gmail.com</a>.
-        </p>
-        <h2>Grievance Officer & Privacy Contact</h2>
-        <p>Name: Aakash Dilliwar</p>
-        <p>
-          Email:{" "}
-          <a href="mailto:levrizz.work@gmail.com">levrizz.work@gmail.com</a>
+          {
+            "All website and checkout traffic is secured over HTTPS/TLS encryption with restricted access controls. Order, billing, consent, packing-verification, and dispute records are retained only for as long as required to fulfill delivery, handle grievance or chargeback windows, enforce intellectual property rights, and satisfy Indian tax and accounting laws. Waitlist entries are retained until you unsubscribe or request deletion."
+          }
         </p>
         <p>
-          Phone / WhatsApp:{" "}
-          <a href="https://wa.me/919302522257">+91 9302522257</a>
+          {
+            "You may request access to the personal information we hold about you, ask to correct inaccurate contact or shipping details prior to dispatch, withdraw consent for non-transactional updates, or request deletion of data no longer required for legal, tax, order-fulfillment, or dispute-resolution purposes by emailing "
+          }
+          <a href="mailto:levrizz.work@gmail.com">{"levrizz.work@gmail.com"}</a>
+          {"."}
         </p>
-        <p>Address: Azad Chowk, Kasaridih, Durg, Chhattisgarh 491001, India</p>
+        <p>
+          {
+            "Purchases on this website must be made by individuals aged 18 or older, or with the involvement and consent of a parent or legal guardian."
+          }
+        </p>
+        <p>
+          {
+            "Changes take effect upon posting on this page with an updated Effective Date."
+          }
+        </p>
+        <ul>
+          <li>{"Name: Aakash Dilliwar"}</li>
+          <li>
+            {
+              "Designation: Proprietor / Author & Grievance Officer (@aakashrebuilds)"
+            }
+          </li>
+          <li>
+            {"Email: "}
+            <a href="mailto:levrizz.work@gmail.com">
+              {"levrizz.work@gmail.com"}
+            </a>
+          </li>
+          <li>{"Phone / WhatsApp: +91 9302522257"}</li>
+          <li>
+            {"Address: Azad Chowk, "}
+            <a href="https://www.google.com/maps/search/Kasaridih,+Durg,+Chhattisgarh+491001,+India?entry=gmail&source=g">
+              {"Kasaridih, Durg, Chhattisgarh 491001, India"}
+            </a>
+          </li>
+        </ul>
       </>
     ),
     terms: (
