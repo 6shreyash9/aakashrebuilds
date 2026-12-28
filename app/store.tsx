@@ -15,7 +15,7 @@ const Film = dynamic(() => import("./film"), {
 const Reader = dynamic(() => import("./reader"), { ssr: false });
 import { Waitlist, Price, CheckoutConsent } from "./checkout";
 
-const RAZORPAY_PAYMENT_URL = "https://rzp.io/rzp/TRVTPNU";
+const RAZORPAY_PAYMENT_URL = "https://rzp.io/rzp/xlQnobS";
 function Gallery({ back = false }: { back?: boolean }) {
   const [side, select] = useState(back ? "Back" : "Front");
   const zoom = useRef<HTMLDialogElement>(null);
