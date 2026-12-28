@@ -126,9 +126,6 @@
   .codex .title h2 {
     font-size: 12.4cqw;
   }
-  .codex .chapters {
-    font-size: 4.65cqw;
-  }
 }
 .codex > [data-jacket] {
   display: none;
