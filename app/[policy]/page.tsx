@@ -403,65 +403,223 @@ export default async function Policy({
     ),
     refund: (
       <>
-        <p>Effective Date: December 28, 2026</p>
+        <p>{"Effective Date: December 29, 2026"}</p>
+        <p>{"Operated By: Aakash Dilliwar (@aakashrebuilds)"}</p>
         <p>
-          Because the Founding Edition of THE UNSAID is a strictly limited
-          100-copy pressing—hand-numbered and personally signed—please review
-          these terms carefully before ordering.
+          {
+            "Framed in accordance with the Consumer Protection Act, 2019, the Consumer Protection (E-Commerce) Rules, 2020, and the Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (effective January 1, 2027), plus applicable RBI and Razorpay guidelines."
+          }
         </p>
-        <h2>Cancellations</h2>
+        <h2>{"1. Strict No-Return / No-Refund Policy (Change of Mind)"}</h2>
         <p>
-          You may request an order cancellation within 24 hours of purchase,
-          provided the copy has not yet been personally inscribed, packed, or
-          dispatched.
-        </p>
-        <p>
-          Email{" "}
-          <a href="mailto:levrizz.work@gmail.com">levrizz.work@gmail.com</a>{" "}
-          with your Order ID to request cancellation. Approved cancellations are
-          refunded in full within 5 to 7 business days.
+          {
+            "The First Founding Edition of THE UNSAID is a strictly limited 100-copy collectible pressing, individually hand-numbered, author-signed, and optionally inscribed to the buyer's requested name."
+          }
         </p>
         <p>
-          Once a copy is personally inscribed or handed to the courier, the
-          order cannot be cancelled.
+          {
+            "All sales are final for change-of-mind reasons. No returns, exchanges, partial refunds, digital swaps, or cancellations after personalization/dispatch are accepted for buyer's remorse, change of mind, dislike of the book's opinions/style/tone, failure to read the product description or pre-order timeline before paying, or spelling typos entered by the buyer in the inscription field."
+          }
         </p>
-        <h2>Returns & Change of Mind</h2>
         <p>
-          Due to the limited-edition, personalized nature of signed books, we do
-          not offer returns, exchanges, or refunds for change of mind after
-          delivery.
+          {
+            "Normal Hand-Signed Variations Are Not Defects: Slight differences in matte cover tone, paper grain, ink density, minor trim tolerances, or handwritten signatures/inscriptions do not qualify for refund or replacement."
+          }
         </p>
-        <h2>Damaged, Defective, or Incorrect Delivery (Free Replacement)</h2>
         <p>
-          If your book arrives physically damaged in transit, has major print
-          defects (such as missing, blank, or torn pages), or you received the
-          wrong item, we will send a free replacement copy (or issue a full
-          refund if all 100 Founding Edition copies are sold out).
+          {
+            "Statutory Rights Notice: Nothing in this policy waives your legal rights under Indian consumer law for genuinely damaged, defective, spurious, misdescribed, wrong, or undelivered orders (Section 3 below)."
+          }
         </p>
-        <p>How to claim within 48 hours of delivery:</p>
-        <ol>
-          <li>
-            Record a clear, unedited unboxing video starting before the outer
-            sealed package is opened, clearly showing the shipping label and the
-            damage or printing defect.
-          </li>
-          <li>
-            Email{" "}
-            <a href="mailto:levrizz.work@gmail.com">levrizz.work@gmail.com</a>{" "}
-            or WhatsApp <a href="https://wa.me/919302522257">+91 9302522257</a>{" "}
-            within 48 hours of delivery with your Order ID, unboxing video, and
-            photos.
-          </li>
-        </ol>
+        <h2>{"2. Order Cancellations"}</h2>
         <p>
-          Once verified (usually within 2 business days), we will dispatch a
-          replacement copy at zero extra cost or initiate a full refund.
+          {
+            "Within 24 Hours (Before Personalization/Dispatch): You may cancel within 24 hours of purchase, provided your copy has not yet been numbered, signed/inscribed, packed, or handed to the courier. Approved pre-personalization cancellations receive a 100% refund with zero cancellation fee."
+          }
         </p>
-        <h2>Refund Timeline</h2>
         <p>
-          All approved refunds are processed through Razorpay back to the
-          original payment method (UPI, card, or bank account) and typically
-          reflect within 5 to 7 business days.
+          {
+            "After Personalization or Dispatch: Once inscribed/signed or dispatched, orders cannot be cancelled."
+          }
+        </p>
+        <p>
+          {
+            "If We Cancel: If we must cancel your confirmed order (e.g., stock exhaustion, unserviceable PIN code, press defect, or security/fraud hold), we issue a 100% refund with zero deduction within 5 to 7 working days."
+          }
+        </p>
+        <p>
+          {"Email "}
+          <a href="mailto:levrizz.work@gmail.com">{"levrizz.work@gmail.com"}</a>
+          {
+            " (Cancellation Request — [Order ID]) with your full name, phone number, and Razorpay Payment ID."
+          }
+        </p>
+        <h2>{"3. Eligible Exceptions (Free Replacement or Full Refund)"}</h2>
+        <p>
+          {
+            "Under Rule 7(4) of the Consumer Protection (E-Commerce) Rules, 2020 and Section 2(47)(viii) of the Consumer Protection Act, 2019, you are entitled to a free replacement or full refund if verified evidence shows:"
+          }
+        </p>
+        <p>
+          {
+            "Severe Transit Damage: Crushed spine, torn cover, water damage inside a sealed parcel, or ripped pages rendering the book materially damaged/unreadable."
+          }
+        </p>
+        <p>
+          {
+            "Printing / Binding Defects: Missing pages, blank pages, duplicated chapters, upside-down/misbound pages, or severe ink smudging affecting readability."
+          }
+        </p>
+        <p>
+          {
+            "Wrong, Tampered, or Missing Item: Delivery of a different product or an empty/missing-item parcel."
+          }
+        </p>
+        <p>
+          {
+            "Material Misdescription: The delivered book is materially different from the advertised product description."
+          }
+        </p>
+        <p>
+          {
+            "Confirmed Loss / Non-Delivery: A prepaid order confirmed lost in transit or undelivered well past the stated Jan 8–10, 2027 pre-order dispatch window plus normal courier transit (without buyer-side address or unavailability fault)."
+          }
+        </p>
+        <p>
+          {
+            "Minor Cosmetic Exclusions: Outer wrapper dust, minor mailer-bag creases with an intact book inside, or tiny corner scuffs under 2 mm from normal domestic handling do not qualify."
+          }
+        </p>
+        <h2>{"4. Mandatory Unboxing Video & Return-Verification Protocol"}</h2>
+        <p>
+          {
+            "To prevent fraudulent, post-reading, or swapped-copy claims, a continuous, unedited unboxing video is mandatory for standard and fast-track approval of all damage, defect, wrong-item, or missing-item claims."
+          }
+        </p>
+        <h3>{"Required Video Criteria:"}</h3>
+        <p>
+          {
+            "Start recording while the outer parcel is completely sealed and intact, before cutting any tape or opening the mailer."
+          }
+        </p>
+        <p>
+          {
+            "Show the shipping label, barcode, Order ID, and recipient name clearly in focus for at least 3 seconds."
+          }
+        </p>
+        <p>
+          {
+            "Rotate all 6 sides of the sealed parcel to show outer condition and any visible tampering."
+          }
+        </p>
+        <p>
+          {
+            "Record in one uninterrupted, unedited take (no cuts, pauses, speed-ups, filters, or stitching)."
+          }
+        </p>
+        <p>
+          {
+            "Open the parcel inside the frame, flip clearly through the book, and show the numbered Founding Edition plate alongside the exact defect, damage, or missing item."
+          }
+        </p>
+        <p>{"Ensure bright, steady lighting with clear focus."}</p>
+        <h3>{"Submission Window & Return of Damaged Copy:"}</h3>
+        <p>
+          {
+            "Submit your claim within 48 hours of confirmed courier delivery via email ("
+          }
+          <a href="mailto:levrizz.work@gmail.com">{"levrizz.work@gmail.com"}</a>
+          {") or WhatsApp ("}
+          <a href="https://wa.me/919302522257">{"+91 9302522257"}</a>
+          {
+            ") with your Order ID, Razorpay Payment ID, issue description, preference (Replacement or Full Refund), 2–3 clear photos, and the unedited unboxing video (or a view-enabled Google Drive link if oversized)."
+          }
+        </p>
+        <p>
+          {
+            'Reverse Pickup Condition (Stops "Keep & Refund" Abuse): For verified damaged/defective/wrong items, we pay 100% of reverse-pickup / return shipping costs and charge zero restocking fees. However, if we arrange reverse pickup, the exact hand-numbered copy matching our pre-dispatch plate photo must be handed back (unwritten-in and without additional deliberate damage) before or upon issuance of a replacement or refund. Refusal to return the verified damaged/defective unit may hold the replacement/refund until returned.'
+          }
+        </p>
+        <p>
+          {
+            "Remedy Selection: Replacement copies are shipped free when stock remains in the 100-copy batch. If the Founding Edition is sold out—or where you are legally entitled to and elect a refund for a verified defective, spurious, misdescribed, or undelivered order—we issue a full refund including shipping paid."
+          }
+        </p>
+        <p>
+          {
+            "Manual Review / Statutory Fairness Clause: While an unedited unboxing video is strictly required for fast-track approval, if you are genuinely unable to provide a video due to unforeseen circumstances, our Grievance Officer will still review the claim on merits using corroborating proof (timestamped outer-parcel photos, shipping label, invoice, defect photos, parcel weight comparison against our dispatch log, and courier remarks) under Indian consumer law. Unsubstantiated claims showing signs of post-delivery misuse, deliberate damage, or copy swapping will be declined in writing with reasons."
+          }
+        </p>
+        <h2>{"5. Refund Mode, Timelines & Tracking"}</h2>
+        <p>
+          {
+            "Original Payment Method Only: All approved refunds are credited via Razorpay back to your original UPI, card, or bank account. No cash refunds or third-party account transfers."
+          }
+        </p>
+        <p>
+          {
+            "Review Window: Decisions are issued in writing within 2 business days of receiving complete evidence."
+          }
+        </p>
+        <p>
+          {
+            "Credit Timeline: Normal Razorpay refunds typically reflect within 5 to 7 working days depending on your bank/card cycle (always within the 30-day statutory period under Section 2(47)(viii) of the Consumer Protection Act, 2019). (Note: Under Razorpay's system rules, normal refunds cannot be initiated past 6 months from capture.)"
+          }
+        </p>
+        <p>
+          {
+            "Refund Reference: We share your Razorpay Refund Reference Number (RRN/ARN where issued) by email so you can track it with your bank."
+          }
+        </p>
+        <h2>{"6. Chargebacks & Good-Faith Resolution"}</h2>
+        <p>
+          {
+            "Contact our Grievance Officer first before initiating a bank/UPI dispute so we can resolve genuine issues quickly. Filing an unfounded chargeback after confirmed delivery of an undamaged copy may result in submitting your order, consent, packing-weight, numbered-plate, and delivery-POD logs to Razorpay and the issuing bank (see Section 8 of our Terms & Conditions)."
+          }
+        </p>
+        <h2>{"7. Grievance Redressal & External Escalation"}</h2>
+        <p>{"Grievance Officer: Aakash Dilliwar (@aakashrebuilds)"}</p>
+        <p>
+          {"Email: "}
+          <a href="mailto:levrizz.work@gmail.com">{"levrizz.work@gmail.com"}</a>
+          {" | Phone / WhatsApp: "}
+          <a href="https://wa.me/919302522257">{"+91 9302522257"}</a>
+        </p>
+        <p>{"Hours: Monday to Saturday, 10:00 AM – 6:00 PM IST"}</p>
+        <p>
+          {"Address: Azad Chowk, Kasaridih, Durg, Chhattisgarh 491001, India"}
+        </p>
+        <h3>{"Complaint Handling Workflow:"}</h3>
+        <p>{"Every complaint receives a unique Complaint Ticket Number."}</p>
+        <p>
+          {
+            "We acknowledge your complaint within 48 hours and provide you a written copy of your recorded complaint (in line with the Consumer Protection (E-Commerce) (Amendment) Rules, 2026 effective January 1, 2027)."
+          }
+        </p>
+        <p>
+          {
+            "We communicate a final resolution in writing within one (1) month (30 days) of receipt."
+          }
+        </p>
+        <h3>{"If Unresolved:"}</h3>
+        <p>
+          {
+            "National Consumer Helpline (NCH): Call toll-free 1915 or 1800-11-4000, SMS/WhatsApp 8800001915, or register at "
+          }
+          <a href="https://consumerhelpline.gov.in">
+            {"https://consumerhelpline.gov.in"}
+          </a>
+        </p>
+        <p>
+          {
+            "Consumer Commission (e-Jagriti): File formally through the official e-Jagriti portal (linked from "
+          }
+          <a href="https://consumerhelpline.gov.in">
+            {"https://consumerhelpline.gov.in"}
+          </a>
+          {
+            ") before the appropriate District Consumer Disputes Redressal Commission under the Consumer Protection Act, 2019."
+          }
         </p>
       </>
     ),
