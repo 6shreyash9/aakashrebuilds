@@ -100,7 +100,7 @@
 .film .lead h1 {
   pointer-events: auto;
 }
-.headline {
+.film .headline {
   position: absolute;
   bottom: 5svh;
 }
@@ -552,7 +552,7 @@ dialog.contents {
   .film .invitation {
     top: 4svh;
   }
-  .headline {
+  .film .headline {
     bottom: 3svh;
   }
 }
@@ -573,14 +573,14 @@ dialog.contents {
     gap: 1.5svh;
     text-align: left;
   }
-  .headline,
+  .film .headline,
   .film .invitation {
     position: static;
   }
-  .headline .kicker {
+  .film .headline .kicker {
     justify-content: flex-start;
   }
-  .headline .kicker:before {
+  .film .headline .kicker:before {
     display: block;
     width: 22px;
   }

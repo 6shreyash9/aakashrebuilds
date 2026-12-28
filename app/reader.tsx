@@ -4,7 +4,6 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { parts } from "@/lib/book";
 import { Leaf, Ribbon } from "./leaf";
-import "./reader.css";
 
 const clamp = (n: number) => Math.min(1, Math.max(0, n));
 function div(name: string, parent: HTMLElement) {

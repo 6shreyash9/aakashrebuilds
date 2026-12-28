@@ -4,6 +4,10 @@ import { parts, policies, thickness, type Stock } from "@/lib/book";
 import { Engraving, Rule } from "./art";
 import { Leaf, Ribbon } from "./leaf";
 import dynamic from "next/dynamic";
+// Load layout styles before the lazy readers measure and pin their first frame.
+import "lenis/dist/lenis.css";
+import "./reader.css";
+import "./film.css";
 const Film = dynamic(() => import("./film"), {
   ssr: false,
   loading: () => (

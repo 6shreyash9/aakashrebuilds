@@ -10,12 +10,10 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import Lenis from "lenis";
-import "lenis/dist/lenis.css";
 import { BookBlock, pageEngine } from "./reader";
 import Scene, { motion, type Motion } from "./studio";
 import { parts } from "@/lib/book";
 import { Preview } from "./preview";
-import "./film.css";
 
 class WebGLBoundary extends Component<{
   fallback: () => void;
