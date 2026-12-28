@@ -1,0 +1,11 @@
+.env*
+tmp/
+review/
+tests/
+*.pdf
+*.jpeg
+desktop.ini
+.git/
+.next/
+node_modules/
+*.tsbuildinfo

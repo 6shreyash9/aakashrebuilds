@@ -1,0 +1,145 @@
+.reader {
+  display: grid;
+  place-items: center;
+  height: calc(100svh - var(--bar));
+  overflow: clip;
+  background: radial-gradient(ellipse at center, #211d19, #090909 78%);
+  position: relative;
+}
+.codex {
+  --w: min(45.5vw, min(59svh, calc(63svh - 34px)));
+  position: relative;
+  width: calc(2 * var(--w));
+  height: calc(var(--w) * 210 / 148);
+  filter: drop-shadow(0 28px 46px #000);
+  perspective: calc(var(--w) * 10.5);
+  perspective-origin: 50% 50%;
+}
+.codex .leaf {
+  position: absolute;
+  top: 0;
+  width: var(--w);
+  height: 100%;
+  padding: 0;
+}
+.codex > .leaf {
+  display: none;
+}
+.codex > .verso {
+  left: 0;
+}
+.codex > .recto,
+.sheet,
+.cast {
+  left: 50%;
+}
+.codex .ink {
+  position: absolute;
+  inset: 3cqw -1%;
+  background: repeating-linear-gradient(#020202 0 1.1em, #101010 1.1em 1.22em);
+  transform-origin: right;
+  transform: scaleX(0);
+}
+.sheet,
+.cast {
+  position: absolute;
+  top: 0;
+  width: var(--w);
+  height: 100%;
+  pointer-events: none;
+}
+.cast {
+  background: linear-gradient(90deg, #000 0%, #000b 45%, transparent);
+  transform-origin: left;
+  opacity: 0;
+}
+.sheet,
+.joint {
+  transform-style: preserve-3d;
+}
+.sheet {
+  transform: translateZ(1px);
+}
+.joint {
+  height: 100%;
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: 100%;
+  transform-origin: left center;
+}
+.sheet > .joint {
+  width: calc(100% / var(--count));
+  left: 0;
+}
+.slice {
+  position: absolute;
+  inset: 0 -1px 0 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  transform: translateZ(0.1px);
+  box-shadow:
+    inset 0 1px #b8ab95,
+    inset 0 -1px #b8ab95;
+}
+.slice.reverse {
+  inset: 0 0 0 -1px;
+  transform: rotateY(180deg) translateZ(0.1px);
+}
+.shade {
+  position: absolute;
+  inset: 0;
+}
+.codex .ribbon {
+  transform: translateZ(2px);
+}
+@media (max-width: 760px) {
+  .codex {
+    --w: min(92vw, 58svh);
+    width: var(--w);
+    perspective-origin: 0 50%;
+    perspective: calc(var(--w) * 6.5);
+  }
+  .codex > .recto,
+  .cast,
+  .sheet {
+    left: 0;
+  }
+  .codex .leaf .corner {
+    display: block;
+  }
+  .codex .leaf:after {
+    border-block: 1px solid var(--dark);
+  }
+  .codex .leaf {
+    background-size: 200% 100%;
+    background-repeat: no-repeat;
+  }
+  .codex .leaf.verso {
+    background-image: url("/firepage.jpeg");
+    background-position: left center;
+  }
+  .codex .leaf.recto {
+    background-image: url("/firepage.jpeg");
+    background-position: right center;
+  }
+  .codex .title h2 {
+    font-size: 12.4cqw;
+  }
+  .codex .chapters {
+    font-size: 4.65cqw;
+  }
+}
+.codex > [data-jacket] {
+  display: none;
+}
+.slice > [data-jacket] {
+  width: var(--w);
+  height: 100%;
+  position: absolute;
+}
+.slice > [data-jacket] img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
