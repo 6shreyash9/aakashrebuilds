@@ -17,7 +17,12 @@ export const metadata: Metadata = {
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-IN">
-      <body>{children}</body>
+      <body>
+        {children}
+        <p className="site-copyright">
+          Copyright © 2027 Aakash Dilliwar (@aakashrebuilds). All rights reserved.
+        </p>
+      </body>
     </html>
   );
 }

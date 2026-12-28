@@ -51,6 +51,19 @@ a:hover {
   color: white;
   text-decoration-color: white;
 }
+.site-copyright {
+  position: fixed;
+  z-index: 30;
+  left: 12px;
+  bottom: 8px;
+  max-width: calc(100vw - 24px);
+  margin: 0;
+  color: #baa997;
+  font: 500 8px/1.35 var(--caps);
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  opacity: 0.72;
+}
 .caps,
 .tabs,
 nav,

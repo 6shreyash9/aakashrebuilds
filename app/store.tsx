@@ -210,7 +210,6 @@ export default function Store({
       <p>
         <em>Once you see the second conversation, you can never unsee it.</em>
       </p>
-      <p>© 2027 Aakash Dilliwar (@aakashrebuilds). All rights reserved.</p>
       <nav aria-label="Legal and contact">
         {policies.map(({ slug, label }) => (
           <a key={slug} href={"/" + slug}>

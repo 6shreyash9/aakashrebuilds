@@ -3,7 +3,7 @@ tmp/
 review/
 tests/
 *.pdf
-*.jpeg
+/*.jpeg
 desktop.ini
 .git/
 .next/
