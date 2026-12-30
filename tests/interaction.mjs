@@ -40,9 +40,29 @@ try {
       await p.waitForTimeout(1000);
       await state();
     };
-    await p.locator(".lead .cta").click();
-    await p.waitForSelector(".checkout[open]");
-    await p.locator(".checkout .close").click();
+    const sensitivity = await p.evaluate(() => {
+      const steps = document.querySelectorAll(".rail button").length - 1;
+      const baseline = Math.max(
+        530,
+        document.querySelector(".film").clientHeight * 0.96,
+      );
+      return (
+        (baseline * steps) /
+        (document.documentElement.scrollHeight - innerHeight)
+      );
+    });
+    assert.ok(Math.abs(sensitivity - (mobile ? 0.92 : 1)) < 0.003);
+    // Verify the hosted checkout handoff without leaving the film or contacting Razorpay.
+    const paymentLink = "https://rzp.io/rzp/*";
+    await p.route(paymentLink, (route) => route.fulfill({ status: 204 }));
+    async function checkPaymentLink(selector) {
+      const [request] = await Promise.all([
+        p.waitForRequest(paymentLink, { timeout: 5000 }),
+        p.locator(selector).click(),
+      ]);
+      assert.ok(request.isNavigationRequest());
+    }
+    await checkPaymentLink(".lead .cta");
     const dev = await p.context().newCDPSession(p);
     async function drag(x, y, dx, dy, touch) {
       if (!touch) {
@@ -84,8 +104,7 @@ try {
       .filter({ hasText: "See What People Leak" })
       .click();
     await checked(3);
-    await p.locator(".ribbon").click();
-    await p.locator(".checkout .close").click();
+    await checkPaymentLink(".ribbon");
     await rail.nth(mobile ? 12 : 8).click();
     await p.waitForTimeout(3000);
     await checked(mobile ? 12 : 8);

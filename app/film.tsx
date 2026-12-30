@@ -28,6 +28,8 @@ class WebGLBoundary extends Component<{
 }
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 const ramp = (x: number) => gsap.parseEase("power2.inOut")(clamp(x));
+const FOOTER_RETURN_MS = 15_000;
+const MOBILE_SCROLL_SENSITIVITY = 0.92;
 function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
   const find = (q: string) => stage.querySelector<HTMLElement>(q)!;
   const all = (q: string) => Array.from(stage.querySelectorAll<HTMLElement>(q));
@@ -329,7 +331,12 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
     pin: true,
     scrub: 0.17,
     start: () => `top ${document.querySelector("header")!.offsetHeight}px`,
-    end: () => "+=" + total * Math.max(530, stage.clientHeight * 0.96),
+    end: () => {
+      const distance = Math.max(530, stage.clientHeight * 0.96);
+      return (
+        "+=" + (total * distance) / (mobile ? MOBILE_SCROLL_SENSITIVITY : 1)
+      );
+    },
     invalidateOnRefresh: true,
     onRefresh: measure,
   });
@@ -348,11 +355,33 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
       },
     );
   }
+  function atFooter() {
+    // Allow for a small rebound when the mobile browser toolbar reappears.
+    const sceneHeight = (tracker.end - tracker.start) / total;
+    return window.scrollY >= tracker.end - sceneHeight * 0.15;
+  }
+  function scheduleReturn() {
+    if (!atFooter()) return;
+    clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      if (
+        atFooter() &&
+        !document.hidden &&
+        !document.querySelector("dialog[open]") &&
+        !foot.contains(document.activeElement)
+      )
+        go(offer);
+    }, FOOTER_RETURN_MS);
+  }
   function settle() {
     const diff = window.scrollY - previousScroll;
     if (diff) direction = Math.sign(diff);
     previousScroll = window.scrollY;
     clearTimeout(timer);
+    if (atFooter()) {
+      scheduleReturn();
+      return;
+    }
     timer = window.setTimeout(function snap() {
       if (
         document.querySelector("dialog[open]") ||
@@ -374,6 +403,7 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
     }, 380);
   }
   window.addEventListener("scroll", settle, { passive: true });
+  foot.addEventListener("focusout", scheduleReturn);
   let resumeFrame = 0;
   function resume() {
     if (document.hidden) return;
@@ -416,6 +446,7 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
     if (contents.open) return;
     gsap.killTweensOf(options);
     toggle.setAttribute("aria-expanded", "false");
+    scheduleReturn();
   }
   function closeOutside(e: MouseEvent) {
     if (e.target === contents) contents.close();
@@ -524,6 +555,7 @@ function compose(stage: HTMLElement, s: Motion, mobile: boolean) {
     resize.disconnect();
     rail.replaceChildren();
     window.removeEventListener("scroll", settle);
+    foot.removeEventListener("focusout", scheduleReturn);
     document.removeEventListener("visibilitychange", resume);
     window.removeEventListener("pageshow", resume);
     window.removeEventListener("focus", resume);

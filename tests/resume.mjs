@@ -25,7 +25,10 @@ try {
       stage.getBoundingClientRect().top +
       window.scrollY -
       document.querySelector("header").offsetHeight;
-    return start + 2.2 * Math.max(530, stage.clientHeight * 0.96);
+    const steps = stage.querySelectorAll(".rail button").length - 1;
+    const distance =
+      (document.documentElement.scrollHeight - innerHeight - start) / steps;
+    return start + 2.2 * distance;
   });
   await page.evaluate((y) => {
     let hidden = false;
