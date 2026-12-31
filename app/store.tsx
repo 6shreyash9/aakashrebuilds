@@ -191,11 +191,6 @@ export default function Store({
       <ul>
         <li>Hand-numbered collector's plate (COPY NO. ___ OF 100)</li>
         <li>Personally signed and issued to your name by Aakash Dilliwar</li>
-        <li>
-          168-page A5 paperback with 15 behavioral diagrams and interactive
-          field logs
-        </li>
-        <li>Ships across India only</li>
       </ul>
       <Price stock={stock} />
       <CheckoutConsent />

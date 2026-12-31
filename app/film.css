@@ -673,12 +673,13 @@ dialog.contents {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 0 4.4vw;
-    gap: 1.3svh;
+    padding: 10px 4.4vw 26px;
+    gap: 2svh;
   }
   .viewer {
     gap: 1.35svh;
     width: 100%;
+    min-height: 0;
   }
   .dock {
     height: 26svh;
@@ -697,6 +698,8 @@ dialog.contents {
     margin-bottom: 4px;
   }
   .film .details {
+    flex: none;
+    width: 100%;
     padding: 0;
     border: 0;
   }
@@ -706,15 +709,24 @@ dialog.contents {
   }
   .film .details h2 {
     font-size: min(9.1vw, 4.2svh);
-    margin: 1.25svh 0;
+    margin: 1.6svh 0 2svh;
   }
   .film .details ul {
     font-size: min(4.2vw, 2.05svh);
-    line-height: 1.16;
+    line-height: 1.25;
   }
   .film .details li {
     padding-left: 17px;
-    margin: 0.9svh 0;
+    margin: 1.25svh 0;
+    text-wrap: balance;
+  }
+  .film .details .checkout-consent {
+    margin: 2svh auto;
+    max-inline-size: 100%;
+    text-wrap: balance;
+  }
+  .film .details .checkout-consent a {
+    white-space: nowrap;
   }
   .film .details li:before {
     width: 5px;
